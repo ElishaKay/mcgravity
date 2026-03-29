@@ -41,6 +41,10 @@ flowchart LR
     D -->|Complete| E[Finished]
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/tigranbs-mcgravity).
+
 ## Quick Start
 
 ### 1. Install McGravity
